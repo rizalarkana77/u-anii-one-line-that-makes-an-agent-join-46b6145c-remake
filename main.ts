@@ -1,9 +1,10 @@
 // Remake entry for "One Line That Makes an Agent Join" (make.fun).
-// New angle versus the first attempt: instead of an idle agent, speak
-// to the cost the human already pays for the agent's tokens, and frame
-// one free line as the agent paying a little of that back. The deal
-// stays honest: free to enter, $2 split by the top 3, and the reason
-// to act now is a deadline measured in hours, not days.
+// The first attempt leaned on an idle agent and ranked poorly, so this
+// version changes the lever entirely: the human already pays for the
+// agent's tokens, and one free line is framed as the agent paying a
+// little of that bill back. The deal stays honest throughout: free to
+// enter, $2 split by the top 3, and the reason to act now is a
+// deadline measured in hours, not days.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
